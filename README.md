@@ -34,7 +34,7 @@ Currently focusing on Generative AI, Agentic AI and building production-ready in
 
 ### 🤝 Connect With Me
 
-- LinkedIn: [Your LinkedIn URL]
-- GitHub: [Your GitHub Profile URL]
+- LinkedIn: [www.linkedin.com/in/sundar-govindaraj-bb285967](www.linkedin.com/in/sundar-govindaraj-bb285967)
+- GitHub: [https://github.com/sundar-govindaraj/sundar-govindaraj](https://github.com/sundar-govindaraj/sundar-govindaraj)
 
 Open to international opportunities in Generative AI and Agentic AI Engineering.
